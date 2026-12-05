@@ -1,0 +1,1 @@
+[{"name":"example-skill-index","note":"Replace with the venues you actually list on. The packager only prints these targets — submission is a stub, nothing is sent.","url":"https://example.com/skills"},{"name":"your-own-storefront","note":"Any JSON list of {name, url} objects works; extra keys are ignored.","url":"https://example.com/my-store"}]
